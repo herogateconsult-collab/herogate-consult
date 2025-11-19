@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Herogate Consult — Unlocking Sustainable Impact</title>
+  <meta name="description" content="Herogate Consult: ESG & CSR advisory for SMEs. Materiality assessments, stakeholder mapping, ESG roadmaps, community-centered CSR portfolio design and measurable KPIs.">
+  <link rel="icon" href="/assets/favicon.png">
+  <style>
+    :root{
+      --green:#0B5D3E; /* primary */
+      --gold:#B8860B; /* accent */
+      --charcoal:#2D2D2D; /* neutral */
+      --muted:#6B6B6B;
+      --bg:#ffffff;
+      --container:1100px;
+      --radius:12px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--charcoal);line-height:1.55}
+    .wrap{max-width:var(--container);margin:0 auto;padding:28px}
+
+    /* header */
+    header{padding:18px 0;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:14px;align-items:center}
+    .brand img{height:56px}
+    .brand h1{margin:0;font-size:20px;letter-spacing:1px;color:var(--green)}
+    nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600}
+    .cta{background:var(--gold);color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700}
+
+    /* hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center;padding:36px 0}
+    .hero h2{font-size:36px;margin:0;color:var(--charcoal)}
+    .hero p{color:var(--muted);margin-top:12px}
+    .hero .actions{margin-top:20px;display:flex;gap:12px}
+    .btn-primary{background:var(--green);color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700}
+    .btn-ghost{border:2px solid var(--green);padding:10px 16px;border-radius:10px;text-decoration:none;color:var(--green);font-weight:700;background:transparent}
+    .card{background:#FAFAFA;border-radius:12px;padding:20px;box-shadow:0 6px 20px rgba(0,0,0,.04)}
+
+    /* services */
+    section h3{color:var(--green);margin-top:0}
+    .services{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:18px}
+    .service{background:#fff;border-radius:12px;padding:18px;border:1px solid #F0F0F0}
+    .service h4{margin:0 0 10px 0}
+    .service ul{margin:0;padding-left:18px;color:var(--muted)}
+
+    /* approach */
+    .approach{display:flex;gap:18px;margin:36px 0}
+    .step{flex:1;background:#fff;padding:18px;border-radius:10px;border:1px solid #F0F0F0}
+    .step small{color:var(--gold);font-weight:700}
+
+    /* contact */
+    .contact{display:grid;grid-template-columns:1fr 420px;gap:24px;align-items:start}
+    form input, form textarea{width:100%;padding:12px;border:1px solid #E8E8E8;border-radius:8px;margin-bottom:10px}
+    form button{background:var(--green);color:#fff;padding:12px 16px;border-radius:8px;border:0;font-weight:700}
+
+    footer{padding:28px 0;border-top:1px solid #F0F0F0;margin-top:36px;color:var(--muted)}
+
+    /* responsiveness */
+    @media (max-width:980px){
+      .hero,.contact{grid-template-columns:1fr}
+      .services{grid-template-columns:1fr}
+      header{flex-direction:column;gap:12px;align-items:flex-start}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <img src="/assets/logo.png" alt="Herogate Consult logo">
+        <div>
+          <h1>HEROGATE CONSULT</h1>
+          <div style="font-size:12px;color:var(--muted);margin-top:4px">Unlocking Sustainable Impact</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#approach">Approach</a>
+        <a href="#about">About</a>
+        <a class="cta" href="#contact">Get Started</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h2>Practical ESG & CSR solutions for SMEs and impact-driven organisations</h2>
+          <p>Herogate Consult helps organisations translate purpose into measurable outcomes — through materiality assessments, stakeholder engagement, ESG roadmaps, and community-centered CSR portfolios.</p>
+          <div class="actions">
+            <a class="btn-primary" href="#contact">Request a consultation</a>
+            <a class="btn-ghost" href="#services">Explore services</a>
+          </div>
+
+          <div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap">
+            <div class="card" style="min-width:220px">
+              <strong>ESG Strategy for SMEs</strong>
+              <div style="color:var(--muted);font-size:14px;margin-top:8px">Materiality · Stakeholders · Roadmap</div>
+            </div>
+            <div class="card" style="min-width:220px">
+              <strong>CSR Portfolio Design</strong>
+              <div style="color:var(--muted);font-size:14px;margin-top:8px">Community needs · Signature programs · KPIs</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card">
+          <h4>Start with a quick diagnostic</h4>
+          <p style="color:var(--muted)">A 2-week rapid diagnostic to map material issues, stakeholder sentiment and a 3-month action plan. Ideal for SMEs starting their ESG journey.</p>
+          <div style="margin-top:12px">
+            <a class="btn-primary" href="#contact">Book diagnostic</a>
+          </div>
+        </aside>
+      </section>
+
+      <section id="services">
+        <h3>Our Services</h3>
+        <div class="services">
+          <div class="service">
+            <h4>ESG Strategy for SMEs</h4>
+            <p style="color:var(--muted)">Tailored, pragmatic ESG strategies that align sustainability with business priorities.</p>
+            <ul>
+              <li><strong>Materiality Assessment</strong> — identify and prioritise what matters most to your business and stakeholders.</li>
+              <li><strong>Stakeholder Mapping</strong> — map influence, expectations and engagement pathways.</li>
+              <li><strong>ESG Roadmap</strong> — short-, medium- and long-term actions with metrics and governance.</li>
+            </ul>
+          </div>
+
+          <div class="service">
+            <h4>CSR Portfolio Design</h4>
+            <p style="color:var(--muted)">Design CSR programs that are relevant, scalable, and measurable.</p>
+            <ul>
+              <li><strong>Identify Community Needs</strong> — participatory assessments and gap analysis.</li>
+              <li><strong>Design Signature Program</strong> — a focused initiative that represents your company’s values and impact goals.</li>
+              <li><strong>Set KPIs</strong> — outputs, outcomes, and impact metrics with a monitoring framework.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="approach">
+        <h3>Our Approach</h3>
+        <div class="approach">
+          <div class="step">
+            <small>01 DISCOVER</small>
+            <h4>Understand context & priorities</h4>
+            <p style="color:var(--muted)">Desk review, stakeholder interviews, and rapid diagnostics to align on key issues.</p>
+          </div>
+          <div class="step">
+            <small>02 DESIGN</small>
+            <h4>Co-create practical solutions</h4>
+            <p style="color:var(--muted)">Materiality matrices, roadmaps and program blueprints designed for implementation.</p>
+          </div>
+          <div class="step">
+            <small>03 DELIVER</small>
+            <h4>Support implementation</h4>
+            <p style="color:var(--muted)">Implementation support, training and governance set-up to ensure ownership and sustainability.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" style="margin-top:18px">
+        <h3>About Herogate Consult</h3>
+        <p style="color:var(--muted)">Herogate Consult is a social impact advisory firm based in Accra, Ghana. With over 15 years of experience in development, CSR and social enterprise, we help organisations embed sustainability into business operations and design CSR programs that deliver measurable community impact.</p>
+        <p style="color:var(--muted)"><strong>Our promise:</strong> Practical, locally-relevant solutions that balance business priorities with community needs.</p>
+      </section>
+
+      <section id="contact" style="margin-top:28px">
+        <h3>Get in Touch</h3>
+        <div class="contact">
+          <div>
+            <p style="color:var(--muted)">Tell us about your needs — whether it’s a short diagnostic, a full ESG strategy, or CSR program design, we’ll provide a tailored plan and a clear price estimate.</p>
+            <p style="color:var(--muted)"><strong>Address:</strong> Accra, Ghana<br><strong>Email:</strong> hello@herogateconsult.com<br><strong>Phone:</strong> +233 24 000 0000</p>
+
+            <h4>Quick offerings & pricing (indicative)</h4>
+            <ul style="color:var(--muted)">
+              <li><strong>Rapid Diagnostic (2 weeks)</strong> — starting GHS 6,000</li>
+              <li><strong>ESG Roadmap (6–8 weeks)</strong> — starting GHS 18,000</li>
+              <li><strong>CSR Portfolio Design (8–12 weeks)</strong> — starting GHS 25,000</li>
+            </ul>
+          </div>
+
+          <aside class="card">
+            <form>
+              <label for="name">Your name</label>
+              <input id="name" placeholder="Full name">
+              <label for="org">Organisation</label>
+              <input id="org" placeholder="Organisation name">
+              <label for="email">Email</label>
+              <input id="email" placeholder="you@company.com" type="email">
+              <label for="message">Message</label>
+              <textarea id="message" rows="6" placeholder="Briefly describe your need"></textarea>
+              <button type="button">Send enquiry</button>
+            </form>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div style="min-width:260px">
+          <strong>Herogate Consult</strong>
+          <div style="color:var(--muted);font-size:13px;margin-top:8px">Unlocking Sustainable Impact — ESG & CSR advisory for SMEs</div>
+        </div>
+        <div style="color:var(--muted);font-size:14px">© Herogate Consult — All rights reserved</div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
